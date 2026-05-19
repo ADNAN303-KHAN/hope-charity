@@ -1,0 +1,580 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hope Charity | Together We Can Make a Difference</title>
+    <meta name="description" content="Hope Charity helps poor children and communities through education, food, and clean water projects. Donate to make a difference.">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Preloader -->
+    <div class="preloader">
+        <div class="loader"></div>
+    </div>
+
+    <!-- Header & Navigation -->
+    <header class="header">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <i class="fa-solid fa-hands-holding-child"></i> Hope Charity
+            </a>
+            
+            <nav class="navbar">
+                <ul class="nav-links">
+                    <li><a href="#home" class="active">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#causes">Causes</a></li>
+                    <li><a href="#volunteers">Volunteers</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                <div class="nav-actions">
+                    <button id="theme-toggle" class="theme-toggle" aria-label="Toggle Dark Mode">
+                        <i class="fa-solid fa-moon"></i>
+                    </button>
+                    <a href="#donate" class="btn btn-primary nav-donate-btn">Donate Now</a>
+                </div>
+            </nav>
+
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero" style="background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('/Users/mdadnankhan/.gemini/antigravity/brain/f809c304-6640-4eab-a56c-a37812971e57/hero_banner_1778843210750.png');">
+        <div class="container hero-content reveal">
+            <h1>Together We Can <span class="highlight">Make a Difference</span></h1>
+            <p>Empowering impoverished children and communities around the world through sustainable programs and your generous support.</p>
+            <div class="hero-btns">
+                <a href="#donate" class="btn btn-primary btn-large">Donate Now</a>
+                <a href="#about" class="btn btn-secondary btn-large">Learn More</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about section-padding">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-img reveal">
+                    <img src="assets/images/about_image_1778843227099.png" alt="Charity volunteers working">
+                    <div class="experience-badge">
+                        <span class="years">15+</span>
+                        <span class="text">Years of Impact</span>
+                    </div>
+                </div>
+                <div class="about-text reveal delay-1">
+                    <div class="section-title">
+                        <span class="subtitle">About Us</span>
+                        <h2>Our Mission and Vision to Change the World</h2>
+                    </div>
+                    <p>At Hope Charity, we believe that every individual deserves a chance at a better life. Our mission is to alleviate poverty, provide quality education, and ensure access to basic necessities like food and clean water for vulnerable communities worldwide.</p>
+                    <p>By working closely with local partners and passionate volunteers, we build sustainable solutions that empower communities to thrive independently. Your support turns our vision of a fairer world into reality.</p>
+                    
+                    <ul class="about-features">
+                        <li><i class="fa-solid fa-check-circle"></i> Sustainable Impact</li>
+                        <li><i class="fa-solid fa-check-circle"></i> 100% Transparency</li>
+                        <li><i class="fa-solid fa-check-circle"></i> Global Reach</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="stats-grid reveal delay-2">
+                <div class="stat-item">
+                    <i class="fa-solid fa-hand-holding-dollar"></i>
+                    <h3 class="counter" data-target="5000000">0</h3>
+                    <p>Donations Raised ($)</p>
+                </div>
+                <div class="stat-item">
+                    <i class="fa-solid fa-users"></i>
+                    <h3 class="counter" data-target="12500">0</h3>
+                    <p>Volunteers</p>
+                </div>
+                <div class="stat-item">
+                    <i class="fa-solid fa-child-reaching"></i>
+                    <h3 class="counter" data-target="85000">0</h3>
+                    <p>Children Helped</p>
+                </div>
+                <div class="stat-item">
+                    <i class="fa-solid fa-diagram-project"></i>
+                    <h3 class="counter" data-target="320">0</h3>
+                    <p>Projects Completed</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Causes Section -->
+    <section id="causes" class="causes section-padding bg-light">
+        <div class="container">
+            <div class="section-title text-center reveal">
+                <span class="subtitle">Latest Causes</span>
+                <h2>Find the Popular Cause and Donate Them</h2>
+            </div>
+            
+            <div class="causes-grid">
+                <!-- Cause 1 -->
+                <div class="cause-card reveal delay-1">
+                    <div class="cause-img">
+                        <img src="assets/images/cause_education_1778843243905.png" alt="Education for Children">
+                        <span class="category">Education</span>
+                    </div>
+                    <div class="cause-content">
+                        <h3>Education for Children</h3>
+                        <p>Providing school supplies, building classrooms, and funding scholarships for underprivileged kids.</p>
+                        
+                        <div class="progress-wrapper">
+                            <div class="progress-info">
+                                <span>Raised: $45,000</span>
+                                <span>Goal: $60,000</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress" style="width: 75%;" data-width="75%"></div>
+                            </div>
+                        </div>
+                        <a href="#donate" class="btn btn-outline btn-full">Donate Now</a>
+                    </div>
+                </div>
+
+                <!-- Cause 2 -->
+                <div class="cause-card reveal delay-2">
+                    <div class="cause-img">
+                        <img src="assets/images/cause_food_1778843261883.png" alt="Food for Families">
+                        <span class="category">Food</span>
+                    </div>
+                    <div class="cause-content">
+                        <h3>Food for Families</h3>
+                        <p>Distributing nutritious food packages to families struggling with hunger and food insecurity.</p>
+                        
+                        <div class="progress-wrapper">
+                            <div class="progress-info">
+                                <span>Raised: $25,000</span>
+                                <span>Goal: $50,000</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress" style="width: 50%;" data-width="50%"></div>
+                            </div>
+                        </div>
+                        <a href="#donate" class="btn btn-outline btn-full">Donate Now</a>
+                    </div>
+                </div>
+
+                <!-- Cause 3 -->
+                <div class="cause-card reveal delay-3">
+                    <div class="cause-img">
+                        <img src="assets/images/cause_water_1778843277526.png" alt="Clean Water Project">
+                        <span class="category">Water</span>
+                    </div>
+                    <div class="cause-content">
+                        <h3>Clean Water Project</h3>
+                        <p>Building wells and water purification systems to provide safe drinking water to remote villages.</p>
+                        
+                        <div class="progress-wrapper">
+                            <div class="progress-info">
+                                <span>Raised: $85,000</span>
+                                <span>Goal: $100,000</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress" style="width: 85%;" data-width="85%"></div>
+                            </div>
+                        </div>
+                        <a href="#donate" class="btn btn-outline btn-full">Donate Now</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Donation Section -->
+    <section id="donate" class="donation section-padding">
+        <div class="container">
+            <div class="donation-wrapper reveal">
+                <div class="donation-info">
+                    <div class="section-title">
+                        <span class="subtitle">Make a Donation</span>
+                        <h2>Your Contribution Can Change a Life</h2>
+                    </div>
+                    <p>Every dollar counts. Choose a one-time donation or become a monthly supporter to ensure continuous impact in the lives of those who need it most.</p>
+                    <div class="faq-accordion">
+                        <div class="accordion-item active">
+                            <button class="accordion-header">Is my donation tax-deductible? <i class="fa-solid fa-chevron-down"></i></button>
+                            <div class="accordion-content">
+                                <p>Yes, Hope Charity is a registered 501(c)(3) nonprofit organization. All donations are tax-deductible to the full extent of the law.</p>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <button class="accordion-header">How is the money spent? <i class="fa-solid fa-chevron-down"></i></button>
+                            <div class="accordion-content">
+                                <p>85% of all donations go directly to our programs, while 15% is used for administrative and fundraising expenses to ensure long-term sustainability.</p>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <button class="accordion-header">Can I cancel a monthly donation? <i class="fa-solid fa-chevron-down"></i></button>
+                            <div class="accordion-content">
+                                <p>Absolutely. You can modify or cancel your recurring donation at any time through your account dashboard or by contacting our support team.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="donation-form-container">
+                    <form id="donationForm" class="donation-form">
+                        <h3>Quick Donation</h3>
+                        
+                        <div class="amount-options">
+                            <label class="amount-radio">
+                                <input type="radio" name="amount" value="10">
+                                <span>$10</span>
+                            </label>
+                            <label class="amount-radio">
+                                <input type="radio" name="amount" value="25">
+                                <span>$25</span>
+                            </label>
+                            <label class="amount-radio">
+                                <input type="radio" name="amount" value="50" checked>
+                                <span>$50</span>
+                            </label>
+                            <label class="amount-radio">
+                                <input type="radio" name="amount" value="100">
+                                <span>$100</span>
+                            </label>
+                            <label class="amount-radio custom-amount">
+                                <input type="number" name="customAmount" id="customAmount" placeholder="Custom" min="1">
+                            </label>
+                        </div>
+
+                        <div class="form-group">
+                            <input type="text" id="donorName" placeholder="Full Name" required>
+                            <span class="error-msg">Name is required</span>
+                        </div>
+                        
+                        <div class="form-group">
+                            <input type="email" id="donorEmail" placeholder="Email Address" required>
+                            <span class="error-msg">Valid email is required</span>
+                        </div>
+                        
+                        <div class="form-group">
+                            <select id="paymentMethod" required>
+                                <option value="" disabled selected>Select Payment Method</option>
+                                <option value="credit">Credit Card</option>
+                                <option value="paypal">PayPal</option>
+                                <option value="bank">Bank Transfer</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <textarea id="donorMessage" placeholder="Leave a message (optional)" rows="3"></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-full">Donate Now</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Volunteers Section -->
+    <section id="volunteers" class="volunteers section-padding bg-light">
+        <div class="container">
+            <div class="section-title text-center reveal">
+                <span class="subtitle">Our Team</span>
+                <h2>Meet Our Dedicated Volunteers</h2>
+            </div>
+            
+            <div class="volunteer-grid">
+                <div class="volunteer-card reveal delay-1">
+                    <div class="vol-img">
+                        <img src="assets/images/gallery_1_1778843605062.png" alt="Priya Patel">
+                        <div class="social-overlay">
+                            <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                            <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                            <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                        </div>
+                    </div>
+                    <div class="vol-info">
+                        <h4>Priya Patel</h4>
+                        <p>Charity Director</p>
+                    </div>
+                </div>
+                
+                <div class="volunteer-card reveal delay-2">
+                    <div class="vol-img">
+                        <img src="assets/images/gallery_2_1778843623588.png" alt="Marcus Johnson">
+                        <div class="social-overlay">
+                            <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                            <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                            <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                        </div>
+                    </div>
+                    <div class="vol-info">
+                        <h4>Marcus Johnson</h4>
+                        <p>Operations Coordinator</p>
+                    </div>
+                </div>
+
+                <div class="volunteer-card reveal delay-3">
+                    <div class="vol-img">
+                        <img src="assets/images/gallery_4_1778843660221.png" alt="Sarah Jenkins">
+                        <div class="social-overlay">
+                            <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                            <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                            <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                        </div>
+                    </div>
+                    <div class="vol-info">
+                        <h4>Sarah Jenkins</h4>
+                        <p>Program Manager</p>
+                    </div>
+                </div>
+
+                <div class="volunteer-card reveal delay-4">
+                    <div class="vol-img">
+                        <img src="assets/images/gallery_5_1778843677215.png" alt="Mateo Rodriguez">
+                        <div class="social-overlay">
+                            <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                            <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                            <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                        </div>
+                    </div>
+                    <div class="vol-info">
+                        <h4>Mateo Rodriguez</h4>
+                        <p>Outreach Specialist</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery-section section-padding">
+        <div class="container">
+            <div class="section-title text-center reveal">
+                <span class="subtitle">Our Gallery</span>
+                <h2>Capturing Moments of Impact</h2>
+            </div>
+            
+            <div class="gallery-grid reveal delay-1">
+                <div class="gallery-item">
+                    <img src="assets/images/gallery_6_1778843693909.png" alt="Tree planting">
+                    <div class="gallery-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/images/hero_banner_1778843210750.png" alt="School supplies">
+                    <div class="gallery-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/images/volunteer_1_1778843294319.png" alt="Medical camp">
+                    <div class="gallery-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/images/volunteer_2_1778843312177.png" alt="Charity Gala">
+                    <div class="gallery-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/images/volunteer_3_1778843327240.png" alt="Building homes">
+                    <div class="gallery-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/images/volunteer_4_1778843343270.png" alt="Summer camp">
+                    <div class="gallery-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonial Section -->
+    <section class="testimonial-section section-padding bg-light">
+        <div class="container">
+            <div class="section-title text-center reveal">
+                <span class="subtitle">Testimonials</span>
+                <h2>What People Say About Us</h2>
+            </div>
+            
+            <div class="testimonial-container reveal delay-1">
+                <div class="testimonial-slider" id="testimonialSlider">
+                    <div class="testimonial-slide active">
+                        <i class="fa-solid fa-quote-left quote-icon"></i>
+                        <p class="testimonial-text">"Volunteering with Hope Charity has been one of the most fulfilling experiences of my life. Seeing the direct impact of our work on these children's faces is truly priceless."</p>
+                        <div class="testimonial-author">
+                            <div class="author-info">
+                                <h4>Emily Chen</h4>
+                                <span>Volunteer</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-slide">
+                        <i class="fa-solid fa-quote-left quote-icon"></i>
+                        <p class="testimonial-text">"I've been a monthly donor for 3 years now. The transparency and regular updates on how the funds are utilized make me confident that my contributions are making a real difference."</p>
+                        <div class="testimonial-author">
+                            <div class="author-info">
+                                <h4>Robert Peterson</h4>
+                                <span>Regular Donor</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-slide">
+                        <i class="fa-solid fa-quote-left quote-icon"></i>
+                        <p class="testimonial-text">"The new water well has completely transformed our village. Our children are healthier, and they can finally attend school instead of walking miles for water every day."</p>
+                        <div class="testimonial-author">
+                            <div class="author-info">
+                                <h4>Amina Diop</h4>
+                                <span>Community Leader</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="slider-dots">
+                    <span class="dot active" data-slide="0"></span>
+                    <span class="dot" data-slide="1"></span>
+                    <span class="dot" data-slide="2"></span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section-padding">
+        <div class="container">
+            <div class="section-title text-center reveal">
+                <span class="subtitle">Contact Us</span>
+                <h2>Get In Touch With Us</h2>
+            </div>
+            
+            <div class="contact-grid">
+                <div class="contact-info reveal delay-1">
+                    <div class="info-card">
+                        <div class="icon"><i class="fa-solid fa-location-dot"></i></div>
+                        <div class="details">
+                            <h4>Our Location</h4>
+                            <p>123 Charity Avenue, NY 10001, USA</p>
+                        </div>
+                    </div>
+                    <div class="info-card">
+                        <div class="icon"><i class="fa-solid fa-phone"></i></div>
+                        <div class="details">
+                            <h4>Phone Number</h4>
+                            <p>+1 (555) 123-4567</p>
+                        </div>
+                    </div>
+                    <div class="info-card">
+                        <div class="icon"><i class="fa-solid fa-envelope"></i></div>
+                        <div class="details">
+                            <h4>Email Address</h4>
+                            <p>hello@hopecharity.org</p>
+                        </div>
+                    </div>
+                    <div class="map-container">
+                        <!-- Using a static map image placeholder or iframe for demo -->
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d193595.15830869428!2d-74.119763973046!3d40.69766374874431!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c24fa5d33f083b%3A0xc80b8f06e177fe62!2sNew%20York%2C%20NY%2C%20USA!5e0!3m2!1sen!2s!4v1683038678096!5m2!1sen!2s" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                </div>
+                
+                <div class="contact-form reveal delay-2">
+                    <form id="contactForm">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <input type="text" placeholder="Your Name" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="email" placeholder="Your Email" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" placeholder="Subject" required>
+                        </div>
+                        <div class="form-group file-upload-group">
+                            <label for="imageUpload" style="display: block; margin-bottom: 8px; font-weight: 500; font-size: 0.9rem;">Upload Image (Optional)</label>
+                            <input type="file" id="imageUpload" accept="image/*" style="width: 100%; padding: 12px; border: 1px dashed var(--primary-color); border-radius: 8px; background-color: transparent; cursor: pointer; color: inherit;">
+                            <img id="imagePreview" src="#" alt="Image Preview" style="display: none; max-width: 100%; max-height: 200px; margin-top: 10px; border-radius: 8px; object-fit: cover;">
+                        </div>
+                        <div class="form-group">
+                            <textarea rows="6" placeholder="Your Message" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col about-col">
+                    <a href="#" class="logo footer-logo">
+                        <i class="fa-solid fa-hands-holding-child"></i> Hope Charity
+                    </a>
+                    <p>We are a non-profit organization dedicated to improving the lives of children and communities in need worldwide.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#causes">Latest Causes</a></li>
+                        <li><a href="#volunteers">Our Volunteers</a></li>
+                        <li><a href="#contact">Contact Us</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Our Programs</h4>
+                    <ul>
+                        <li><a href="#">Child Education</a></li>
+                        <li><a href="#">Food & Nutrition</a></li>
+                        <li><a href="#">Clean Water</a></li>
+                        <li><a href="#">Medical Facilities</a></li>
+                        <li><a href="#">Emergency Relief</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col newsletter-col">
+                    <h4>Newsletter</h4>
+                    <p>Subscribe to our newsletter to get latest updates and news.</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Email Address" required>
+                        <button type="submit"><i class="fa-solid fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 Hope Charity. All rights reserved. Designed with <i class="fa-solid fa-heart" style="color: #ff5722;"></i></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to top button -->
+    <button id="backToTop" class="back-to-top" aria-label="Back to top">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="toast">
+        <div class="toast-icon">
+            <i class="fa-solid fa-check-circle"></i>
+        </div>
+        <div class="toast-content">
+            <h4>Success!</h4>
+            <p id="toastMsg">Action completed successfully.</p>
+        </div>
+        <button class="toast-close"><i class="fa-solid fa-xmark"></i></button>
+    </div>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
